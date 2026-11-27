@@ -1,0 +1,202 @@
+{
+  "access": {
+    "embargo": {
+      "active": false,
+      "reason": null
+    },
+    "files": "public",
+    "record": "public",
+    "status": "open"
+  },
+  "created": "2026-08-05T22:09:07.552669+00:00",
+  "custom_fields": {
+    "code:codeRepository": "https://github.com/AparnaMuraleedharan/DataProcessing"
+  },
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "files": {
+    "count": 1,
+    "enabled": true,
+    "entries": {
+      "AparnaMuraleedharan/DataProcessing-v1.0.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:40d8df1944da837f6bb3d0acfa17c360",
+        "ext": "zip",
+        "id": "52ea4fe0-7ed2-4ad7-bb7f-dc556d15f466",
+        "key": "AparnaMuraleedharan/DataProcessing-v1.0.zip",
+        "links": {
+          "container": "https://zenodo.org/api/records/21814763/files/AparnaMuraleedharan/DataProcessing-v1.0.zip/container",
+          "content": "https://zenodo.org/api/records/21814763/files/AparnaMuraleedharan/DataProcessing-v1.0.zip/content",
+          "self": "https://zenodo.org/api/records/21814763/files/AparnaMuraleedharan/DataProcessing-v1.0.zip"
+        },
+        "metadata": null,
+        "mimetype": "application/zip",
+        "size": 2190,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 2190
+  },
+  "id": "21814763",
+  "is_draft": false,
+  "is_published": true,
+  "links": {
+    "access": "https://zenodo.org/api/records/21814763/access",
+    "access_grants": "https://zenodo.org/api/records/21814763/access/grants",
+    "access_links": "https://zenodo.org/api/records/21814763/access/links",
+    "access_request": "https://zenodo.org/api/records/21814763/access/request",
+    "access_users": "https://zenodo.org/api/records/21814763/access/users",
+    "communities": "https://zenodo.org/api/records/21814763/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/21814763/communities-suggestions",
+    "doi": "https://doi.org/10.5281/zenodo.21814763",
+    "draft": "https://zenodo.org/api/records/21814763/draft",
+    "file_modification": "https://zenodo.org/api/records/21814763/file-modification",
+    "files": "https://zenodo.org/api/records/21814763/files",
+    "latest": "https://zenodo.org/api/records/21814763/versions/latest",
+    "latest_html": "https://zenodo.org/records/21814763/latest",
+    "media_files": "https://zenodo.org/api/records/21814763/media-files",
+    "parent": "https://zenodo.org/api/records/21814762",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21814762",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21814762",
+    "parent_html": "https://zenodo.org/records/21814762",
+    "preview_html": "https://zenodo.org/records/21814763?preview=1",
+    "quota_increase": "https://zenodo.org/api/records/21814763/quota-increase",
+    "request_deletion": "https://zenodo.org/api/records/21814763/request-deletion",
+    "requests": "https://zenodo.org/api/records/21814763/requests",
+    "reserve_doi": "https://zenodo.org/api/records/21814763/draft/pids/doi",
+    "self": "https://zenodo.org/api/records/21814763",
+    "self_doi": "https://doi.org/10.5281/zenodo.21814763",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21814763",
+    "self_html": "https://zenodo.org/records/21814763",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:21814763/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:21814763/sequence/default",
+    "versions": "https://zenodo.org/api/records/21814763/versions"
+  },
+  "media_files": {
+    "count": 0,
+    "enabled": false,
+    "entries": {},
+    "order": [],
+    "total_bytes": 0
+  },
+  "metadata": {
+    "creators": [
+      {
+        "person_or_org": {
+          "family_name": "Aparna Muraleedharan",
+          "name": "Aparna Muraleedharan",
+          "type": "personal"
+        }
+      }
+    ],
+    "description": "For consolidating raw data files from each of the two distillation labview systems",
+    "publication_date": "2026-08-05",
+    "publisher": "Zenodo",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/AparnaMuraleedharan/DataProcessing/tree/v1.0",
+        "relation_type": {
+          "id": "issupplementto",
+          "title": {
+            "de": "Erg\u00e4nzt",
+            "en": "Is supplement to"
+          }
+        },
+        "resource_type": {
+          "id": "software",
+          "title": {
+            "de": "Software",
+            "en": "Software"
+          }
+        },
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "id": "software",
+      "title": {
+        "de": "Software",
+        "en": "Software"
+      }
+    },
+    "rights": [
+      {
+        "description": {
+          "en": "A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code."
+        },
+        "id": "mit",
+        "props": {
+          "scheme": "spdx",
+          "url": "https://opensource.org/licenses/MIT"
+        },
+        "title": {
+          "en": "MIT License"
+        }
+      }
+    ],
+    "title": "AparnaMuraleedharan/DataProcessing: Zenodo data processing",
+    "version": "v1.0"
+  },
+  "parent": {
+    "access": {
+      "owned_by": {
+        "user": "1458212"
+      },
+      "settings": {
+        "accept_conditions_text": null,
+        "allow_guest_requests": false,
+        "allow_user_requests": false,
+        "secret_link_expiration": 0
+      }
+    },
+    "communities": {},
+    "id": "21814762",
+    "pids": {
+      "doi": {
+        "client": "datacite",
+        "identifier": "10.5281/zenodo.21814762",
+        "provider": "datacite"
+      }
+    }
+  },
+  "pids": {
+    "doi": {
+      "client": "datacite",
+      "identifier": "10.5281/zenodo.21814763",
+      "provider": "datacite"
+    },
+    "oai": {
+      "identifier": "oai:zenodo.org:21814763",
+      "provider": "oai"
+    }
+  },
+  "revision_id": 4,
+  "stats": {
+    "all_versions": {
+      "data_volume": 32850.0,
+      "downloads": 15,
+      "unique_downloads": 14,
+      "unique_views": 28,
+      "views": 30
+    },
+    "this_version": {
+      "data_volume": 32850.0,
+      "downloads": 15,
+      "unique_downloads": 14,
+      "unique_views": 28,
+      "views": 30
+    }
+  },
+  "status": "published",
+  "swh": {},
+  "updated": "2026-08-05T22:09:09.144867+00:00",
+  "versions": {
+    "index": 1,
+    "is_latest": true
+  }
+}
